@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pnpm --version)",
+      "Bash(pnpm --filter @sentinel/orchestrator build)",
+      "Bash(pnpm --filter @sentinel/mcp-server build)",
+      "Bash(timeout 5 node --loader \"../../node_modules/tsx/dist/esm/index.mjs\" src/index.ts)",
+      "Bash(node dist/index.js)",
+      "Bash(pnpm --filter @sentinel/db build)"
+    ]
+  }
+}
